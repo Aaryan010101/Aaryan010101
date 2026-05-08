@@ -1,5 +1,5 @@
-# 💫 About Me:
- Hi 👋, I'm Aaryan Thakur<br><br>💻 Full-Stack Developer & Cloud/AI Enthusiast  <br>🚀 Building modern web applications and scalable projects    <br><br>🌟 About Me<br><br>  🔭 I’m currently working on **EduExam Hub**<br>  🌱 I’m currently learning **Full Stack Development, Cloud & Automation** <br>  🤝 I’m looking to collaborate on **Web & AI Projects**<br>  💬 Ask me about **React, Next.js, JavaScript, Cloud & AI**<br>  ⚡ Fun fact: I love building real-world SaaS projects<br>
+Hi 👋, I'm Aaryan Thakur:
+Full-Stack Developer & Cloud/AI Enthusiast  <br>🚀 Building modern web applications and scalable projects    <br><br>🌟 About Me<br><br>  🔭 I’m currently working on **EduExam Hub**<br>  🌱 I’m currently learning **Full Stack Development, Cloud & Automation** <br>  🤝 I’m looking to collaborate on **Web & AI Projects**<br>  💬 Ask me about **React, Next.js, JavaScript, Cloud & AI**<br>  ⚡ Fun fact: I love building real-world SaaS projects<br>
 
 
 # 💻 Tech Stack:
